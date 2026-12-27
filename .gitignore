@@ -5,4 +5,4 @@ build_direct/
 app/build/
 *.keystore
 *.jks
-*.apk
+*.idsig

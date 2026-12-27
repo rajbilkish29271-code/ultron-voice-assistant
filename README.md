@@ -3,10 +3,10 @@
 A lightweight, native Android voice assistant (`com.ultron.assistant`, v1.0.0) with zero external library dependencies.
 
 ## Download APK
-Download the signed installable APK directly from the [Latest Release](https://github.com/rajbilkish29271-code/ultron-voice-assistant/releases/latest) (`Ultron.apk`, ~49 KB, Android 8.0–15).
+Download the signed installable APK directly from the [Latest Release](https://github.com/rajbilkish29271-code/ultron-voice-assistant/raw/main/Ultron.apk) (`Ultron.apk`, ~49 KB, Android 8.0–15).
 
 ### Install on Android
-1. Tap **`Ultron.apk`** under Releases to download it.
+1. Tap **`Ultron.apk`** to download it directly.
 2. Open the downloaded file and allow **Install unknown apps** when prompted.
 3. Open **ULTRON**, grant **Microphone** permission, and tap the reactor orb to speak.
 
